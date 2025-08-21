@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+# Django SQLite database
+db.sqlite3
+
+# Django log file
+django.log
+
+# Ignore generated test folder
+test_folder/
